@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono&family=Noto+Sans+JP:wght@400;500;700&family=Poppins:wght@600&display=swap');
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+  }
+
+  body {
+    @apply bg-gray-50 text-gray-900 font-body;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading text-gray-900;
+  }
+}
+
+@layer utilities {
+  .glass {
+    /* bg-white/70 syntax requires opacity modifiers to be enabled or usually works in v3/v4 */
+    @apply bg-white/70 backdrop-blur-md border border-white/20;
+  }
+}
